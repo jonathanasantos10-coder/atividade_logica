@@ -1,0 +1,39 @@
+#geral{
+    margin: 20px auto;
+    padding: 20px;
+    width: 450px;
+    min-height: 450px;
+    background-color: #eba43a;
+}
+
+h3{
+    color: #333;
+}
+
+form{
+    background-color:#ffff;
+    padding: 20px;
+    margin: 20px 0px;
+}
+
+label, input{
+    display: block;
+    margin: 10px 0px;
+}
+
+label{
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+#resultado{
+    width: 400px;
+    height: 250px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2em;
+    border-radius: 8p;
+}
