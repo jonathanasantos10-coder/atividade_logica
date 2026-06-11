@@ -15,7 +15,7 @@ formDados.addEventListener('submit', (evt) => {
     let area = largura * altura
     let tinta_necessaria = area / rendimento
     let area_total = area 
-    let tinta_totlal = tinta_necessaria
+    let tinta_total = tinta_necessaria
 
-     divResultado.innerHTML = `A área a ser pintada é: ${area_total.toFixed(2)} m² <br> A quantidade de tinta necessária é: ${tinta_totlal.toFixed(2)} litros`
+     divResultado.innerHTML = `A área a ser pintada é: ${area_total.toFixed(2)} m² A quantidade de tinta necessária é: ${tinta_total.toFixed(2)} litros`
 })
