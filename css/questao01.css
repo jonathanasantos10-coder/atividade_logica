@@ -3,17 +3,18 @@
     padding: 20px;
     width: 450px;
     min-height: 450px;
-    background-color: #eba43a;
+    background-color: #ecc496;
 }
 
 h3{
-    color: #333;
+    color: #070707;
 }
 
 form{
     background-color:#ffff;
     padding: 20px;
     margin: 20px 0px;
+    border-radius: 8px;
 }
 
 label, input{
@@ -29,11 +30,11 @@ label{
 #resultado{
     width: 400px;
     height: 250px;
-    background-color: #f0f0f0;
+    background-color: #ffff;
     padding: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 1.2em;
-    border-radius: 8p;
+    border-radius: 8px;
 }
